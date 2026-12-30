@@ -1,41 +1,57 @@
 <div align="center">
 
-# Hey, I'm Daisy 🌼
+<sub>SOFTWARE ENGINEER / SYSTEMS BUILDER</sub>
 
-### Developer tools · Web apps · Mobile experiences
+# Daisy
 
-Building useful things, one commit at a time.
+**Building software that makes complex systems easier to operate.**
 
-[Explore my repositories](https://github.com/daisyorscry?tab=repositories) · [devloom](https://github.com/daisyorscry/devloom) · [ITTS](https://github.com/daisyorscry/itts)
+Backend engineering, developer platforms, and cloud infrastructure.
+
+[Repositories](https://github.com/daisyorscry?tab=repositories)
 
 </div>
 
 ---
 
-### A little about my work
+### Engineering focus
 
-My projects span local development tooling, community platforms, and mobile apps. This is where I build, experiment, and share what I learn along the way.
+<table>
+<tr>
+<td width="50%">
 
-- **Developer experience** — making local services easier to manage and understand.
-- **Web & community** — building spaces for learning, documentation, and collaboration.
-- **Mobile** — turning everyday needs into practical apps.
+**Backend Engineering**
 
-### Selected projects
+APIs, microservices, event-driven systems, and data services.
 
-| Project | What it does | Language |
-| :--- | :--- | :--- |
-| **[devloom](https://github.com/daisyorscry/devloom)** | A local control panel for development services, with live logs, health checks, memory monitoring, and OpenTelemetry. | TypeScript |
-| **[ITTS](https://github.com/daisyorscry/itts)** | An open community platform for learning, documentation, and tech collaboration. | TypeScript |
-| **[FineOne](https://github.com/daisyorscry/FineOne-ITTS)** | A mobile project for making personal finances easier to manage. | Dart |
+`Go` `TypeScript` `PHP` `PostgreSQL`
 
-### Around the codebase
+</td>
+<td width="50%">
 
-**TypeScript** · **Go** · **Dart** · **Java** · **PHP**
+**Infrastructure & Platforms**
 
-From [Go learning notes](https://github.com/daisyorscry/Doc_Belajar-Golang-Dasar) to [REST API experiments](https://github.com/daisyorscry/SpringWeb-RestAPI), the smaller projects are part of the journey too.
+Container orchestration, self-hosted infrastructure, networking, and developer experience.
+
+`Kubernetes` `Docker` `Linux` `Proxmox`
+
+</td>
+</tr>
+</table>
+
+### Selected work
+
+| Project | Description |
+| :--- | :--- |
+| **Runvel** | A developer platform for deploying and managing applications. |
+| **[Resolve](https://github.com/daisyorscry/resolve)** | Incident management and service reliability platform. |
+| **[Devloom](https://github.com/daisyorscry/devloom)** | Local development control plane for services, logs, and observability. |
+| **[ITTS](https://github.com/daisyorscry/itts)** | Community platform for learning and technical collaboration. |
+
+### Toolkit
+
+`Go` `TypeScript` `React` `Laravel` `PostgreSQL` `RabbitMQ` `Kubernetes` `Docker` `Linux` `Git`
 
 ---
 
-<div align="center">
-<sub>Build something useful. Learn something new. Keep going.</sub>
-</div>
+<sub>Designed for reliability. Built to be understood.</sub>
