@@ -16,41 +16,24 @@ Backend engineering, developer platforms, and cloud infrastructure.
 
 ### Engineering focus
 
+I build APIs and event-driven services, scalable web applications, and self-hosted infrastructure with an emphasis on reliability and developer experience.
+
+### Technology stack
+
 <table>
 <tr>
-<td width="50%">
-
-**Backend Engineering**
-
-APIs, microservices, event-driven systems, and data services.
-
-`Go` `TypeScript` `PHP` `PostgreSQL`
-
-</td>
-<td width="50%">
-
-**Infrastructure & Platforms**
-
-Container orchestration, self-hosted infrastructure, networking, and developer experience.
-
-`Kubernetes` `Docker` `Linux` `Proxmox`
-
-</td>
+<td><strong>Backend & Data</strong></td>
+<td><img src="https://skillicons.dev/icons?i=go,ts,nodejs,php,laravel,postgres,rabbitmq&theme=dark" alt="Go, TypeScript, Node.js, PHP, Laravel, PostgreSQL, RabbitMQ" /></td>
+</tr>
+<tr>
+<td><strong>Frontend</strong></td>
+<td><img src="https://skillicons.dev/icons?i=react,vite,tailwind,vue&theme=dark" alt="React, Vite, Tailwind CSS, Vue" /></td>
+</tr>
+<tr>
+<td><strong>Infrastructure</strong></td>
+<td><img src="https://skillicons.dev/icons?i=kubernetes,docker,linux,nginx,git,gitlab&theme=dark" alt="Kubernetes, Docker, Linux, Nginx, Git, GitLab" /></td>
 </tr>
 </table>
-
-### Selected work
-
-| Project | Description |
-| :--- | :--- |
-| **Runvel** | A developer platform for deploying and managing applications. |
-| **[Resolve](https://github.com/daisyorscry/resolve)** | Incident management and service reliability platform. |
-| **[Devloom](https://github.com/daisyorscry/devloom)** | Local development control plane for services, logs, and observability. |
-| **[ITTS](https://github.com/daisyorscry/itts)** | Community platform for learning and technical collaboration. |
-
-### Toolkit
-
-`Go` `TypeScript` `React` `Laravel` `PostgreSQL` `RabbitMQ` `Kubernetes` `Docker` `Linux` `Git`
 
 ---
 
