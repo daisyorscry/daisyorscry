@@ -18,6 +18,6 @@
 
 <sub>INFRASTRUCTURE</sub>
 
-<img src="https://skillicons.dev/icons?i=kubernetes,docker,linux,nginx,git,gitlab&theme=dark" alt="Kubernetes, Docker, Linux, Nginx, Git, GitLab" />
+<img src="https://skillicons.dev/icons?i=kubernetes,docker,linux,nginx,git,gitlab&theme=dark" alt="Kubernetes, Docker, Linux, Nginx, Git, GitLab" />&nbsp;<img src="./assets/proxmox.svg" width="48" height="48" alt="Proxmox VE" />
 
 </div>
